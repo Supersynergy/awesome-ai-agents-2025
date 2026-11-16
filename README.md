@@ -521,7 +521,7 @@ Production rule: define a closed task, machine-checkable oracle, maximum step co
 ## Agent memory
 
 <details>
-<summary><strong>📋 Show 6 entries</strong></summary>
+<summary><strong>📋 Show 7 entries</strong></summary>
 
 - **[Mem0](https://github.com/mem0ai/mem0)**<br>
   Focus: Cross-session memory with temporal retrieval
@@ -540,6 +540,9 @@ Production rule: define a closed task, machine-checkable oracle, maximum step co
 
 - **[Synapse](https://github.com/Supersynergy/synapse-memory)**<br>
   Focus: Local cited memory with recovery checkpoints
+
+- **[Screenpipe](https://github.com/screenpipe/screenpipe)**<br>
+  Focus: Searchable local screen text and audio history for agent recall and meeting context via [MCP](https://github.com/screenpipe/screenpipe/tree/main/packages/screenpipe-mcp) and a local API; source-available under the Screenpipe Commercial License
 
 </details>
 
