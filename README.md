@@ -596,7 +596,7 @@ Minimum controls: least-privilege tool scopes, server allowlists, validated tool
 ## Deployment and sandboxing
 
 <details>
-<summary><strong>📋 Show 11 entries</strong></summary>
+<summary><strong>📋 Show 12 entries</strong></summary>
 
 - **[NVIDIA OpenShell](https://github.com/NVIDIA/OpenShell)**<br>
   Use case: Declarative filesystem, process, network, and inference policies for agent sandboxes
@@ -627,6 +627,9 @@ Minimum controls: least-privilege tool scopes, server allowlists, validated tool
 
 - **[Modal](https://modal.com/)**<br>
   Use case: Serverless compute for agent and model workloads
+
+- **[Sandscale](https://sandscale.dev)**<br>
+  Use case: A dedicated Firecracker microVM for each coding agent, via remote MCP server, REST API or TypeScript SDK
 
 - **[BentoML](https://github.com/bentoml/BentoML)**<br>
   Use case: Packaging and serving model-backed applications
