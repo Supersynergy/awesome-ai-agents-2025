@@ -429,7 +429,7 @@ The October research adds [OpenBench](https://github.com/minghinmatthewlam/openb
 The complete current catalog is in [SKILLS.md](docs/SKILLS.md). The table below keeps the main index scannable while preserving the important domain boundaries.
 
 <details>
-<summary><strong>📋 Show 16 entries</strong></summary>
+<summary><strong>📋 Show 17 entries</strong></summary>
 
 - **[OpenAI Skills](https://github.com/openai/skills)**<br>
   Role: Codex skill catalog; inspect each skill's instructions and permissions
@@ -448,6 +448,9 @@ The complete current catalog is in [SKILLS.md](docs/SKILLS.md). The table below 
 
 - **[Trail of Bits Skills](https://github.com/trailofbits/skills)**<br>
   Role: Security research and verification for coding agents
+
+- **[IMBA Wallet Agent MCP & Skill](https://github.com/IMBAwallet/agent-mcp)**<br>
+  Role: Keyless hosted docs MCP, Ed25519 prepaid spend MCP (zero crypto-withdrawal endpoints), and Agent Skill for virtual Visa/Mastercard cards, 150+ country travel eSIMs, and 20,000+ gift cards
 
 - **[AWS Agent Toolkit](https://github.com/aws/agent-toolkit-for-aws)**<br>
   Role: AWS tools and skills for coding agents
