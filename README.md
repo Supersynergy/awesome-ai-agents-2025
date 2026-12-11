@@ -166,7 +166,7 @@ Choose the tool access your task needs. Check the actual result before relying o
 ## Agent runtimes and platforms
 
 <details>
-<summary><strong>📋 Show 15 entries</strong></summary>
+<summary><strong>📋 Show 16 entries</strong></summary>
 
 - **[OpenClaw](https://github.com/openclaw/openclaw)**<br>
   Delivery: Self-hosted<br>
@@ -187,6 +187,10 @@ Choose the tool access your task needs. Check the actual result before relying o
 - **[Docker Agent](https://github.com/docker/docker-agent)**<br>
   Delivery: Docker Desktop / self-hosted<br>
   Use case: Declarative YAML agents with MCP tools
+
+- **[Agent Barn](https://github.com/aai-labs/agent-barn)**<br>
+  Delivery: Self-hosted (Kubernetes + Helm)<br>
+  Use case: Control plane that routes team conversations in Slack, Teams, Telegram, Discord or email to agents and records every conversation, tool call, log and cost
 
 - **[Kun](https://github.com/KunAgent/Kun)**<br>
   Delivery: Local-first<br>
@@ -771,3 +775,4 @@ PRs are welcome. See [CONTRIBUTING.md](.github/CONTRIBUTING.md).
 MIT License — see [LICENSE](LICENSE).
 
 **Checked 13 October 2026** · [Contributing guide](.github/CONTRIBUTING.md) · [Audit](docs/UPDATE-2026-10-13.md)
+
