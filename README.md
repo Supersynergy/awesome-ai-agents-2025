@@ -136,7 +136,7 @@ Give a coding agent a concrete change to make. Compare the interface and model s
 ## Research and everyday agents
 
 <details>
-<summary><strong>📋 Show 5 entries</strong></summary>
+<summary><strong>📋 Show 6 entries</strong></summary>
 
 - **[OpenAI Deep Research](https://openai.com/index/introducing-deep-research/)**<br>
   What it helps you do: Investigate a question and produce a report with sources<br>
@@ -157,6 +157,10 @@ Give a coding agent a concrete change to make. Compare the interface and model s
 - **[OpenClaw](https://github.com/openclaw/openclaw)**<br>
   What it helps you do: Run a personal assistant across connected channels and tools<br>
   How you use it: Self-hosted assistant
+
+- **[Super Agent](https://super-agent.team/)**<br>
+  What it helps you do: Hand off tasks from the web, WeChat or Telegram and have them run on your own Mac or Windows computers<br>
+  How you use it: Hosted service plus a local connector on each machine
 
 </details>
 
